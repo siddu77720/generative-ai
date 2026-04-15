@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Text Generator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>AI Text Generator</h1>
+        <p>Select a prompt and click "Generate" to see the output:</p>
+
+        <!-- Dropdown Menu for Prompts -->
+        <select id="inputText">
+            <option value="">Select a prompt</option>
+            <option value="Detective Story">Detective Story</option>
+            <option value="Robot World">Robot World</option>
+            <option value="Poem: Seasons">Poem: Seasons</option>
+            <option value="Wild Conversation">Wild Conversation</option>
+            <option value="Letter from Space">Letter from Space</option>
+            <option value="Letter to Future Self">Letter to Future Self</option>
+            <option value="Dream Vacation">Dream Vacation</option>
+            <option value="Motivational Letter">Motivational Letter</option>
+            <option value="New Holiday">New Holiday</option>
+            <option value="Time Travel">Time Travel</option>
+            <option value="Floating City">Floating City</option>
+            <option value="Letter to Childhood Self">Letter to Childhood Self</option>
+            <option value="Perfect Nature Day">Perfect Nature Day</option>
+            <option value="Moon Poem">Moon Poem</option>
+            <option value="Utopian World">Utopian World</option>
+        </select>
+
+        <!-- Generate Button -->
+        <button onclick="generateText()">Generate</button>
+
+        <!-- Output Display Area -->
+        <div id="output" class="output"></div>
+    </div>
+
+    <!-- Created by Siddu -->
+    <footer>
+        Created by Siddu
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
